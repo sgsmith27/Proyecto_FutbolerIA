@@ -4,9 +4,12 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 expected = [
-    '01_datos_y_protocolo_colab.ipynb',
-    '02_mlp_entrenamiento_completo_colab_final.ipynb',
-    '03_lstm_entrenamiento_completo_colab_final.ipynb',
+    '01_datos_y_protocolo.ipynb',
+    '02_mlp_futbolerIA.ipynb',
+    '03_lstm_futbolerIA.ipynb',
+    '04_cnn_exploracion_dataset.ipynb',
+    '05_cnn_preprocesamiento_dataset.ipynb',
+    '06_cnn_resnet18_futbolerIA.ipynb'
 ]
 for name in expected:
     p = root / 'notebooks' / name
