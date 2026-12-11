@@ -1,0 +1,22 @@
+# Datasets, pesos y archivos de inferencia individuales
+*.csv
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.parquet
+*.zip
+*.7z
+*.tar.gz
+private/
+datasets/
+outputs*/
+# Configuración, cachés y entornos
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
